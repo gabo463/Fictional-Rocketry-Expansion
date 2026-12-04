@@ -1,4 +1,4 @@
-CUSTOM ENGINE CONFIGS (55)
+CUSTOM ENGINE CONFIGS (67)
 Source: Custom-Engines mod (all of them are in it)
 * = its stats are first estimates (real engines use published numbers where there are any).
 Thrust and Isp are vacuum values. Unlock = ECM cost.
@@ -6,8 +6,34 @@ Sizes in Part 2 are realistic estimates, based on each engine's stats and simila
 
 
 ============================================================
-PART 1: UPGRADES (16) - part already exists in ROEngines
+PART 1: UPGRADES (26) - part already exists in ROEngines
 ============================================================
+
+EARLIER ERAS - upgrades from 1975 to 2010
+
+Year  Config      Country      Upgrade of  Part         Thrust     Isp      Mass     Ignitions  Unlock   Tech node
+1975  RZ.2-Mk5*   UK           RZ.2-Mk4    ROE-RZ       850 kN     286 s    964 kg   ground     15000    orbitalRocketry1972
+1976  RZ20-Mk3*   UK           RZ20-Mk2    ROE-RZ20     85 kN      430 s    140 kg   15         10000    hydrolox1976
+1978  J-2SR*      USA          J-2S        ROE-J2       1200 kN    438 s    1.5 t    8          30000    hydrolox1976
+1988  NERVA-IR*   USA          NERVA-I     ROE-NERVA    334 kN     905 s    9.5 t    100        40000    improvedNuclearPropulsion
+1992  Viking-7*   France       Viking-6    ROE-Viking5  800 kN     281 s    838 kg   1          10000    orbitalRocketry1992
+1994  RD-57M2*    Russia       RD-57M      ROE-RD57     440 kN     463 s    882 kg   10         15000    FRSC1992
+1994  RD-120M*    Ukraine      RD-120      ROE-RD120    900 kN     352 s    1.15 t   10         30000    stagedCombustion1992
+1998  HM-7C*      France       HM-7B       ROE-HM7      70 kN      446 s    175 kg   5          15000    hydrolox1998
+2005  LE-7R*      Japan        LE-7A-2     ROE-LE7      1098 kN    438 s    1.9 t    4          40000    FRSC1998
+2010  RS-68R*     USA          RS-68A      ROE-RS68     3641 kN    412 s    7.4 t    5          60000    hydrolox2009
+
+  RZ.2-Mk5   Stronger RZ.2 for a longer Blue Streak. Lights on the ground only.
+  RZ20-Mk3   RZ.20 with more thrust and more restarts.
+  J-2SR      J-2S with more restarts, for tugs and Moon missions.
+  NERVA-IR   NERVA I with a lighter reactor that runs longer.
+  Viking-7   Uprated Viking for Ariane 4 boosters.
+  RD-57M2    RD-57M with more restarts, for hydrolox upper stages.
+  RD-120M    Uprated RD-120 for the Zenit upper stage.
+  HM-7C      HM-7B that can restart.
+  LE-7R      Reusable LE-7A with restarts. Heavier for a longer life.
+  RS-68R     Reusable RS-68 with a cooled nozzle and restarts.
+
 
 KEROLOX - RD-170 family (RG-1 + LOX)
 
@@ -81,16 +107,18 @@ Year  Config      Country      Upgrade of  Part         Thrust     Isp      Mass
 
 
 ============================================================
-PART 2: BRAND NEW ENGINES (39) - not in ROEngines or ROEE, needs a new model
+PART 2: BRAND NEW ENGINES (41) - not in ROEngines or ROEE, needs a new model
 ============================================================
 
 KEROLOX (RP-1 + LOX)
 
 Year  Config      Country      Thrust     Isp      Mass     Nozzle    Length   Ignitions  Unlock   Tech node
+1995  LE-20*      Japan        1200 kN    300 s    1.3 t    1.3 m     3.1 m    1          60000    orbitalRocketry1992
 2022  KRE-075*    South Korea  744 kN     298.6 s  1.0 t    1.0 m     2.9 m    1          50000    orbitalRocketry2019
 2028  SE-2000*    India        2030 kN    335 s    2.7 t    1.5 m     3.8 m    1          120000   stagedCombustionNF
 2030  YF-130*     China        5400 kN    335 s    7.0 t    2x 1.8 m  4.5 m    1          200000   stagedCombustionNF
 
+  LE-20      Kerolox engine for Japanese boosters.
   KRE-075    Real engine. Powers South Korea's Nuri rocket.
   SE-2000    Real engine in development for India's LVM3 rocket and its successors.
   YF-130     Real engine in development, with two nozzles. Built for China's super-heavy rockets.
@@ -115,11 +143,13 @@ Year  Config      Country      Thrust     Isp      Mass     Nozzle    Length   I
 HYDROLOX (LH2 + LOX)
 
 Year  Config      Country      Thrust     Isp      Mass     Nozzle    Length   Ignitions  Unlock   Tech node
+1982  RZ-100*     UK           1000 kN    430 s    1.5 t    2.0 m     3.6 m    1          80000    hydrolox1981
 2030  YF-90*      China        2200 kN    453 s    3.6 t    2.6 m     4.5 m    2          150000   FRSCNF
 2032  RL-80*      USA          356 kN     466 s    620 kg   2.7 m     4.7 m    45         100000   hydroloxNF
 2032  LE-11*      Japan        250 kN     460 s    430 kg   2.4 m     4.4 m    10         80000    hydroloxNF
 2045  RDE-110*    Japan        110 kN     480 s    260 kg   1.7 m     2.9 m    20         200000   hydroloxNF
 
+  RZ-100     Big British hydrolox engine for heavy rocket cores.
   RL-80      New expander cycle engine for heavy upper stages. A big step in thrust over the RL10 with the same expander simplicity.
   YF-90      Real engine in development. China's big hydrolox engine for heavy rockets.
   LE-11      Successor to Japan's LE-5 for upper stages, with more thrust and better Isp.
@@ -158,7 +188,7 @@ NUCLEAR THERMAL (LH2, water for the NTW-100)
 
 Year  Config      Country      Thrust     Isp      Mass     Nozzle    Length   Ignitions  Unlock   Tech node
 1981  RD-0410x4   USSR         140.8 kN   910 s    8.5 t    4x 1.6 m  4.0 m    10         150000   basicNuclearPropulsion
-1981  RD-0411P    USSR         392.3 kN   880 s    8.0 t    2.0 m     6.5 m    30         120000   basicNuclearPropulsion
+1981  YaRD-250*   USSR         250 kN     890 s    6.5 t    2.0 m     6.5 m    30         100000   basicNuclearPropulsion
 2000  NTR-1*      USA          330 kN     905 s    8.5 t    2.4 m     8.5 m    60         150000   advancedNuclearPropulsion
 2005  RD-0410M    Russia       196 kN     915 s    5.5 t    1.7 m     5.5 m    20         250000   advancedNuclearPropulsion
 2010  RD-0415     Russia       392 kN     925 s    8.0 t    2.4 m     7.5 m    60         150000   efficientNuclearPropulsion
@@ -169,6 +199,7 @@ Year  Config      Country      Thrust     Isp      Mass     Nozzle    Length   I
 2045  NTW-100*    USA          100 kN     370 s    2.4 t    1.4 m     5.0 m    100        150000   nuclearPropulsionNF2
 2050  NTP-450*    USA          450 kN     1000 s   8.0 t    3.0 m     9.0 m    150        350000   nuclearPropulsionNF2
 
+  YaRD-250   Mid-size nuclear engine. Fills the gap between the RD-0410 cluster and the big RD-0411.
   NTR-1      Modern first-generation nuclear thermal engine with updated controls and materials. Conservative flight-ready design.
   RD-0415V   Uses the RD-0415 model.
   NTP-110    Compact reactor engine with improved fuel elements. Small, light, and efficient for tugs and probes.
