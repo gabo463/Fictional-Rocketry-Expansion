@@ -1,0 +1,216 @@
+CUSTOM ENGINE CONFIGS (55)
+Source: Custom-Engines mod (engines without * are already in it)
+* = not in the mod yet. Its stats are first estimates (real engines use published numbers where there are any).
+Thrust and Isp are vacuum values. Unlock = ECM cost.
+Sizes in Part 2 are realistic estimates, based on each engine's stats and similar real engines. Nozzle = exit diameter.
+
+
+============================================================
+PART 1: UPGRADES (16) - part already exists in ROEngines
+============================================================
+
+KEROLOX - RD-170 family (RG-1 + LOX)
+
+Year  Config      Country      Upgrade of  Part         Thrust     Isp      Mass     Ignitions  Unlock   Tech node
+1995  RD-170M     Russia       RD-170      ROE-RD170    8036 kN    337.8 s  10.2 t   1          20000    stagedCombustion1992
+2015  RD-175      Russia       RD-171M     ROE-RD170    9810 kN    339.5 s  12.2 t   1          150000   stagedCombustion2014
+2025  RD-175M     Russia       RD-175      ROE-RD170    10100 kN   340.5 s  12.1 t   1          40000    stagedCombustionNF
+2030  RD-175V     Russia       RD-175M     ROE-RD170    10100 kN   340 s    13.2 t   unlimited  60000    stagedCombustionNF
+2050  RD-1900     Russia       RD-175V     ROE-RD170    11800 kN   343 s    13.4 t   3          250000   stagedCombustionNF
+
+
+KEROLOX - F-1 family (RP-1 + LOX)
+
+Year  Config      Country      Upgrade of  Part         Thrust     Isp      Mass     Ignitions  Unlock   Tech node
+2016  F-1M*       USA          F-1A        ROE-F1B      9000 kN    300 s    10.0 t   1          90000    orbitalRocketry2014
+2030  F-1C*       USA          F-1M        ROE-F1B      9700 kN    306 s    10.4 t   1          40000    orbitalRocketryNF
+
+  F-1M       Modernized gas generator kerolox engine with a simplified turbopump and fewer parts. Cheap, heavy, and powerful.
+  F-1C       Further F-1M uprating with higher chamber pressure and advanced materials. Pushes the gas generator cycle to its practical limit.
+
+
+KEROLOX - RD-191 family (RG-1 + LOX)
+
+Year  Config      Country      Upgrade of  Part         Thrust     Isp      Mass     Ignitions  Unlock   Tech node
+2030  RD-191R*    Russia       RD-191      ROE-RD191    2085 kN    337.5 s  2.6 t    unlimited  40000    stagedCombustionNF
+
+  RD-191R    Reusable RD-191 for boosters that fly back and land. Heavier than the original for durability.
+
+
+METHALOX - BE-4 / Raptor-class (LCH4 + LOX)
+
+Year  Config      Country      Upgrade of  Part         Thrust     Isp      Mass     Ignitions  Unlock   Tech node
+2028  BE-4R*      USA          BE-4        ROE-BE4      2650 kN    341 s    2.5 t    unlimited  30000    stagedCombustionNF
+
+  BE-4R      Reusable BE-4 derivative with deep throttling and hardened turbomachinery. Oxygen-rich staged combustion, built for booster landing burns.
+
+
+HYDROLOX - RD-0120 and RD-0146 families (LH2 + LOX)
+
+Year  Config      Country      Upgrade of  Part         Thrust     Isp      Mass     Ignitions  Unlock   Tech node
+2015  RD-0120V    Russia       RD-0120M    ROE-RD0120   2005 kN    465 s    3.75 t   2          30000    FRSC2014
+2025  RD-0146V    Russia       RD-0146D    ROE-RD0146   98.1 kN    472 s    260 kg   10         40000    hydroloxNF
+2040  RD-0146V-3  Russia       RD-0146V    ROE-RD0146   98.1 kN    474 s    255 kg   unlimited  30000    hydroloxNF
+
+
+HYDROLOX - J-2X family (LH2 + LOX)
+
+Year  Config      Country      Upgrade of  Part         Thrust     Isp      Mass     Ignitions  Unlock   Tech node
+2030  J-2XR*      USA          J-2X        ROE-J2X      1400 kN    452 s    2.5 t    8          50000    hydroloxNF
+
+  J-2XR      Uprated J-2X with more restarts, for heavy upper stages and Moon departure burns.
+
+
+HYDROLOX - RS-25 family (LH2 + LOX)
+
+Year  Config      Country      Upgrade of  Part         Thrust     Isp      Mass     Ignitions  Unlock   Tech node
+2024  RS-25L*     USA          RS-25D/E    ROE-RS25     2400 kN    452.3 s  3.8 t    1          60000    FRSC2019
+2030  RS-25R*     USA          RS-25D/E    ROE-RS25     2280 kN    452.3 s  4.1 t    10         80000    FRSCNF
+
+  RS-25L     Low-cost expendable RS-25 for SLS-class cores. Simplified manufacturing and fewer parts, with a small thrust uprating.
+  RS-25R     Reusable RS-25 with refurbishable turbomachinery and in-flight restart. Heavier and slightly lower thrust for the added durability.
+
+
+HYDROLOX - RL10 family (LH2 + LOX)
+
+Year  Config      Country      Upgrade of  Part         Thrust     Isp      Mass     Ignitions  Unlock   Tech node
+2045  RL10-N*     USA          RL10E-3EL   ROE-RL10B2   112 kN     473 s    250 kg   unlimited  60000    hydroloxNF
+
+  RL10-N     Next-generation RL10 for orbital tugs and depots. Reusable with unlimited restarts and the best Isp of the family.
+
+
+
+============================================================
+PART 2: BRAND NEW ENGINES (39) - not in ROEngines or ROEE, needs a new model
+============================================================
+
+KEROLOX (RP-1 + LOX)
+
+Year  Config      Country      Thrust     Isp      Mass     Nozzle    Length   Ignitions  Unlock   Tech node
+2022  KRE-075*    South Korea  744 kN     298.6 s  1.0 t    1.0 m     2.9 m    1          50000    orbitalRocketry2019
+2028  SE-2000*    India        2030 kN    335 s    2.7 t    1.5 m     3.8 m    1          120000   stagedCombustionNF
+2030  YF-130*     China        5400 kN    335 s    7.0 t    2x 1.8 m  4.5 m    1          200000   stagedCombustionNF
+
+  KRE-075    Real engine. Powers South Korea's Nuri rocket.
+  SE-2000    Real engine in development for India's LVM3 rocket and its successors.
+  YF-130     Real engine in development, with two nozzles. Built for China's super-heavy rockets.
+
+
+METHALOX (LCH4 + LOX)
+
+Year  Config      Country      Thrust     Isp      Mass     Nozzle    Length   Ignitions  Unlock   Tech node
+2030  MV-600*     Europe       600 kN     372 s    650 kg   2.0 m     3.8 m    30         100000   stagedCombustionNF
+2030  Prometheus* Europe       1080 kN    330 s    1.3 t    1.3 m     2.9 m    5          80000    orbitalRocketryNF
+2035  FFSC-3300*  USA          3300 kN    355 s    1.8 t    1.7 m     3.6 m    unlimited  150000   stagedCombustionNF
+2040  BE-5*       USA          4000 kN    345 s    3.6 t    2.3 m     4.4 m    unlimited  120000   stagedCombustionNF
+2040  AS-1500*    Germany      1500 kN    350 s    1.6 t    2.4 m     1.8 m    unlimited  150000   stagedCombustionNF
+
+  MV-600     Mid-size methalox vacuum engine for upper stages and tugs. Fills the gap between the M10 and the Raptor Vacuum.
+  Prometheus Real engine in development. Cheap reusable booster engine for Europe's next rockets.
+  FFSC-3300  Speculative full-flow staged combustion methalox engine. Very high chamber pressure and low mass, with the best Isp of any methalox option here.
+  BE-5       Larger successor to the BE-4R for heavy and super-heavy boosters. Higher chamber pressure and a longer rated life.
+  AS-1500    Methalox aerospike that stays efficient from the ground to space. For single-stage and reusable ships. Nozzle size is its width.
+
+
+HYDROLOX (LH2 + LOX)
+
+Year  Config      Country      Thrust     Isp      Mass     Nozzle    Length   Ignitions  Unlock   Tech node
+2030  YF-90*      China        2200 kN    453 s    3.6 t    2.6 m     4.5 m    2          150000   FRSCNF
+2032  RL-80*      USA          356 kN     466 s    620 kg   2.7 m     4.7 m    45         100000   hydroloxNF
+2032  LE-11*      Japan        250 kN     460 s    430 kg   2.4 m     4.4 m    10         80000    hydroloxNF
+2045  RDE-110*    Japan        110 kN     480 s    260 kg   1.7 m     2.9 m    20         200000   hydroloxNF
+
+  RL-80      New expander cycle engine for heavy upper stages. A big step in thrust over the RL10 with the same expander simplicity.
+  YF-90      Real engine in development. China's big hydrolox engine for heavy rockets.
+  LE-11      Successor to Japan's LE-5 for upper stages, with more thrust and better Isp.
+  RDE-110    Experimental upper-stage engine that burns its fuel in a spinning shockwave (rotating detonation).
+
+
+LANDING ENGINES
+
+Year  Config      Country      Fuel         Thrust     Isp      Mass     Nozzle    Length   Ignitions  Unlock   Tech node
+2030  SL-45*      India        MMH+MON3     45 kN      318 s    150 kg   1.4 m     2.3 m    unlimited  40000    orbitalRocketryNF
+2030  TL-50*      USA          LCH4+LOX     50 kN      335 s    90 kg    0.7 m     1.4 m    unlimited  40000    orbitalRocketryNF
+2035  ML-120*     China        LCH4+LOX     120 kN     365 s    220 kg   1.3 m     2.5 m    50         80000    orbitalRocketryNF
+2040  HL-200*     Japan        LH2+LOX      200 kN     455 s    420 kg   1.6 m     3.0 m    50         100000   hydroloxNF
+2045  CO-100*     USA          CO+LOX       100 kN     280 s    230 kg   1.0 m     2.1 m    50         120000   orbitalRocketryNF
+
+  SL-45      Simple engine with no pumps, for getting crews back off the surface. Its fuel keeps for months without boiling off.
+  TL-50      Mounted high on a big lander for the last moments of a Moon landing, so the exhaust kicks up less dust.
+  ML-120     Mars lander engine for landing and taking off again. Deep throttling and many restarts.
+  HL-200     Heavy cargo lander engine for the Moon. Much stronger than the BE-7, with deep throttling.
+  CO-100     For short hops on Mars. Both propellants can be made from the Martian air. Carbon monoxide still has to be set up as an engine fuel.
+
+
+ORBITAL MANEUVERING ENGINES
+
+Year  Config      Country      Fuel         Thrust     Isp      Mass     Nozzle    Length   Ignitions  Unlock   Tech node
+2030  OME-S*      Europe       MMH+MON3     30 kN      340 s    95 kg    1.1 m     2.1 m    unlimited  30000    orbitalRocketryNF
+2032  OME-M*      China        LCH4+LOX     30 kN      360 s    100 kg   0.7 m     1.5 m    unlimited  40000    orbitalRocketryNF
+2035  OME-H*      USA          LH2+LOX      10 kN      435 s    45 kg    0.5 m     1.0 m    unlimited  50000    hydroloxNF
+
+  OME-S      Modern pump-fed replacement for the Shuttle's AJ10-190. Storable fuel, so it suits long missions.
+  OME-M      Methalox version for reusable ships. Runs on the same fuel as the main engines.
+  OME-H      Small hydrolox engine that burns the fuel boiling off in the tanks. For depots and hydrolox ships.
+
+
+NUCLEAR THERMAL (LH2, water for the NTW-100)
+
+Year  Config      Country      Thrust     Isp      Mass     Nozzle    Length   Ignitions  Unlock   Tech node
+1981  RD-0410x4   USSR         140.8 kN   910 s    8.5 t    4x 1.6 m  4.0 m    10         150000   basicNuclearPropulsion
+1981  RD-0411P    USSR         392.3 kN   880 s    8.0 t    2.0 m     6.5 m    30         120000   basicNuclearPropulsion
+2000  NTR-1*      USA          330 kN     905 s    8.5 t    2.4 m     8.5 m    60         150000   advancedNuclearPropulsion
+2005  RD-0410M    Russia       196 kN     915 s    5.5 t    1.7 m     5.5 m    20         250000   advancedNuclearPropulsion
+2010  RD-0415     Russia       392 kN     925 s    8.0 t    2.4 m     7.5 m    60         150000   efficientNuclearPropulsion
+2025  RD-0415V    Russia       392 kN     935 s    7.8 t    2.4 m     7.5 m    90         100000   nuclearPropulsionNF
+2028  NTP-110*    USA          110 kN     925 s    2.4 t    1.8 m     7.0 m    60         150000   nuclearPropulsionNF
+2035  RD-0420     Russia       450 kN     960 s    8.5 t    2.5 m     8.0 m    120        300000   nuclearPropulsionNF2
+2040  NTR-B*      USA          125 kN     930 s    3.6 t    1.8 m     7.5 m    100        80000    nuclearPropulsionNF2
+2045  NTW-100*    USA          100 kN     370 s    2.4 t    1.4 m     5.0 m    100        150000   nuclearPropulsionNF2
+2050  NTP-450*    USA          450 kN     1000 s   8.0 t    3.0 m     9.0 m    150        350000   nuclearPropulsionNF2
+
+  NTR-1      Modern first-generation nuclear thermal engine with updated controls and materials. Conservative flight-ready design.
+  RD-0415V   Uses the RD-0415 model.
+  NTP-110    Compact reactor engine with improved fuel elements. Small, light, and efficient for tugs and probes.
+  NTR-B      NTP-110 uprated with a longer-life reactor and radiation shielding for crewed vehicles. Heavier than the NTP-110. Uses the NTP-110 model with a radiation shield added.
+  NTW-100    Nuclear engine that runs on plain water, so tugs can refuel from ice on the Moon or asteroids.
+  NTP-450    Advanced high-thrust reactor engine for fast crewed Mars transports. Very high core temperature and restart capability.
+
+
+ELECTRIC (Xenon, lithium for the LiT-500, argon for the AHT-50)
+
+Year  Config      Country      Thrust     Isp      Mass     Diameter  Length   Power      Unlock   Tech node
+2020  ID-500M     Russia       1.02 N     7500 s   100 kg   0.70 m    0.35 m   50 kW      40000    elecPropulsion2019
+2025  TEM-1       Russia       5.24 N     7000 s   450 kg   1.9 m     0.8 m    250 kW     500000   elecPropulsionNF
+2035  TEM-2       Russia       10.20 N    7500 s   800 kg   2.7 m     0.8 m    500 kW     300000   elecPropulsionNF
+2050  LiT-500*    Russia       15.3 N     4000 s   750 kg   0.6 m     1.2 m    500 kW     300000   elecPropulsionNF
+2055  TEM-3       Russia       19.88 N    8000 s   1300 kg  3.6 m     0.8 m    1000 kW    400000   colonization2051ElecProp
+2030  SPT-200     Russia       0.73 N     2500 s   38 kg    0.32 m    0.18 m   15 kW      30000    elecPropulsionNF
+2032  AHT-50*     China        2.24 N     2500 s   110 kg   0.6 m     0.3 m    50 kW      60000    elecPropulsionNF
+2045  SPT-300     Russia       1.26 N     3000 s   66 kg    0.48 m    0.25 m   30 kW      50000    elecPropulsionNF
+
+  AHT-50     Argon Hall thruster for cargo tugs. Argon is far cheaper than xenon.
+  LiT-500    Lithium plasma thruster for big cargo tugs. High thrust for an electric engine, but it needs a 500 kW reactor.
+
+
+
+============================================================
+NOTES
+============================================================
+
+Minimum throttle
+  RD-0120V    902 kN (45%)
+  RD-0146V    58.9 kN (60%)
+  RD-0146V-3  39.2 kN (40%)
+  RD-191R     565 kN (27%)
+  SL-45       none (fixed thrust)
+  TL-50       15 kN (30%)
+  ML-120      24 kN (20%)
+  HL-200      20 kN (10%)
+  CO-100      30 kN (30%)
+
+Changes to existing RO engines (already in the mod)
+  ID-500      34.8 kg -> 77 kg (2.2 kg/kW), so the ID-500M and TEM engines are real upgrades
+
+Still to decide
+  1. The stats of engines marked * still need a check by someone who knows engines.
