@@ -1,6 +1,6 @@
 CUSTOM ENGINE CONFIGS (55)
-Source: Custom-Engines mod (engines without * are already in it)
-* = not in the mod yet. Its stats are first estimates (real engines use published numbers where there are any).
+Source: Custom-Engines mod (all of them are in it)
+* = its stats are first estimates (real engines use published numbers where there are any).
 Thrust and Isp are vacuum values. Unlock = ECM cost.
 Sizes in Part 2 are realistic estimates, based on each engine's stats and similar real engines. Nozzle = exit diameter.
 
@@ -22,7 +22,7 @@ Year  Config      Country      Upgrade of  Part         Thrust     Isp      Mass
 KEROLOX - F-1 family (RP-1 + LOX)
 
 Year  Config      Country      Upgrade of  Part         Thrust     Isp      Mass     Ignitions  Unlock   Tech node
-2016  F-1M*       USA          F-1A        ROE-F1B      9000 kN    300 s    10.0 t   1          90000    orbitalRocketry2014
+2019  F-1M*       USA          F-1A        ROE-F1B      9000 kN    300 s    10.0 t   1          90000    orbitalRocketry2019
 2030  F-1C*       USA          F-1M        ROE-F1B      9700 kN    306 s    10.4 t   1          40000    orbitalRocketryNF
 
   F-1M       Modernized gas generator kerolox engine with a simplified turbopump and fewer parts. Cheap, heavy, and powerful.
@@ -139,7 +139,7 @@ Year  Config      Country      Fuel         Thrust     Isp      Mass     Nozzle 
   TL-50      Mounted high on a big lander for the last moments of a Moon landing, so the exhaust kicks up less dust.
   ML-120     Mars lander engine for landing and taking off again. Deep throttling and many restarts.
   HL-200     Heavy cargo lander engine for the Moon. Much stronger than the BE-7, with deep throttling.
-  CO-100     For short hops on Mars. Both propellants can be made from the Martian air. Carbon monoxide still has to be set up as an engine fuel.
+  CO-100     For short hops on Mars. Both propellants can be made from the Martian air.
 
 
 ORBITAL MANEUVERING ENGINES
