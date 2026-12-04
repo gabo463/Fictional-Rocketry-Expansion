@@ -187,7 +187,7 @@ Year  Config      Country      Fuel         Thrust     Isp      Mass     Nozzle 
 NUCLEAR THERMAL (LH2, water for the NTW-100)
 
 Year  Config      Country      Thrust     Isp      Mass     Nozzle    Length   Ignitions  Unlock   Tech node
-1981  RD-0410x4   USSR         140.8 kN   910 s    8.5 t    4x 1.6 m  4.0 m    10         150000   basicNuclearPropulsion
+1981  YaRD-140*   USSR         140 kN     900 s    4.5 t    1.6 m     5.5 m    30         150000   basicNuclearPropulsion
 1981  YaRD-250*   USSR         250 kN     890 s    6.5 t    2.0 m     6.5 m    30         100000   basicNuclearPropulsion
 2000  NTR-1*      USA          330 kN     905 s    8.5 t    2.4 m     8.5 m    60         150000   advancedNuclearPropulsion
 2005  RD-0410M    Russia       196 kN     915 s    5.5 t    1.7 m     5.5 m    20         250000   advancedNuclearPropulsion
@@ -199,7 +199,8 @@ Year  Config      Country      Thrust     Isp      Mass     Nozzle    Length   I
 2045  NTW-100*    USA          100 kN     370 s    2.4 t    1.4 m     5.0 m    100        150000   nuclearPropulsionNF2
 2050  NTP-450*    USA          450 kN     1000 s   8.0 t    3.0 m     9.0 m    150        350000   nuclearPropulsionNF2
 
-  YaRD-250   Mid-size nuclear engine. Fills the gap between the RD-0410 cluster and the big RD-0411.
+  YaRD-140   Makes 10 kW of electricity between burns, cooled by a ring of radiator panels.
+  YaRD-250   Mid-size nuclear engine. Fills the gap between the YaRD-140 and the big RD-0411.
   NTR-1      Modern first-generation nuclear thermal engine with updated controls and materials. Conservative flight-ready design.
   RD-0415V   Uses the RD-0415 model.
   NTP-110    Compact reactor engine with improved fuel elements. Small, light, and efficient for tugs and probes.
