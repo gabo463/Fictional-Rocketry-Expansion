@@ -1,4 +1,4 @@
-CUSTOM ENGINE CONFIGS (67)
+CUSTOM ENGINE CONFIGS (72)
 Source: Custom-Engines mod (all of them are in it)
 * = its stats are first estimates (real engines use published numbers where there are any).
 Thrust and Isp are vacuum values. Unlock = ECM cost.
@@ -40,7 +40,7 @@ KEROLOX - RD-170 family (RG-1 + LOX)
 Year  Config      Country      Upgrade of  Part         Thrust     Isp      Mass     Ignitions  Unlock   Tech node
 1995  RD-170M     Russia       RD-170      ROE-RD170    8036 kN    337.8 s  10.2 t   1          20000    stagedCombustion1992
 2015  RD-175      Russia       RD-171M     ROE-RD170    9810 kN    339.5 s  12.2 t   1          150000   stagedCombustion2014
-2025  RD-175M     Russia       RD-175      ROE-RD170    10100 kN   340.5 s  12.1 t   1          40000    stagedCombustionNF
+2025  RD-175M     Russia       RD-175      ROE-RD170    10100 kN   340.5 s  12.1 t   1          40000    stagedCombustion2019
 2030  RD-175V     Russia       RD-175M     ROE-RD170    10100 kN   340 s    13.2 t   unlimited  60000    stagedCombustionNF
 2050  RD-1900     Russia       RD-175V     ROE-RD170    11800 kN   343 s    13.4 t   3          250000   stagedCombustionNF
 
@@ -75,7 +75,7 @@ HYDROLOX - RD-0120 and RD-0146 families (LH2 + LOX)
 
 Year  Config      Country      Upgrade of  Part         Thrust     Isp      Mass     Ignitions  Unlock   Tech node
 2015  RD-0120V    Russia       RD-0120M    ROE-RD0120   2005 kN    465 s    3.75 t   2          30000    FRSC2014
-2025  RD-0146V    Russia       RD-0146D    ROE-RD0146   98.1 kN    472 s    260 kg   10         40000    hydroloxNF
+2025  RD-0146V    Russia       RD-0146D    ROE-RD0146   98.1 kN    472 s    260 kg   10         40000    hydrolox2019
 2040  RD-0146V-3  Russia       RD-0146V    ROE-RD0146   98.1 kN    474 s    255 kg   unlimited  30000    hydroloxNF
 
 
@@ -107,7 +107,7 @@ Year  Config      Country      Upgrade of  Part         Thrust     Isp      Mass
 
 
 ============================================================
-PART 2: BRAND NEW ENGINES (41) - not in ROEngines or ROEE, needs a new model
+PART 2: BRAND NEW ENGINES (46) - not in ROEngines or ROEE, needs a new model
 ============================================================
 
 KEROLOX (RP-1 + LOX)
@@ -115,7 +115,7 @@ KEROLOX (RP-1 + LOX)
 Year  Config      Country      Thrust     Isp      Mass     Nozzle    Length   Ignitions  Unlock   Tech node
 1995  LE-20*      Japan        1200 kN    300 s    1.3 t    1.3 m     3.1 m    1          60000    orbitalRocketry1992
 2022  KRE-075*    South Korea  744 kN     298.6 s  1.0 t    1.0 m     2.9 m    1          50000    orbitalRocketry2019
-2028  SE-2000*    India        2030 kN    335 s    2.7 t    1.5 m     3.8 m    1          120000   stagedCombustionNF
+2028  SE-2000*    India        2030 kN    335 s    2.7 t    1.5 m     3.8 m    1          120000   stagedCombustion2019
 2030  YF-130*     China        5400 kN    335 s    7.0 t    2x 1.8 m  4.5 m    1          200000   stagedCombustionNF
 
   LE-20      Kerolox engine for Japanese boosters.
@@ -187,8 +187,9 @@ Year  Config      Country      Fuel         Thrust     Isp      Mass     Nozzle 
 NUCLEAR THERMAL (LH2, water for the NTW-100)
 
 Year  Config      Country      Thrust     Isp      Mass     Nozzle    Length   Ignitions  Unlock   Tech node
-1981  YaRD-140*   USSR         140 kN     900 s    4.5 t    1.6 m     5.5 m    30         150000   basicNuclearPropulsion
-1981  YaRD-250*   USSR         250 kN     890 s    6.5 t    2.0 m     6.5 m    30         100000   basicNuclearPropulsion
+1968  Dumbo*      USA          200 kN     810 s    2.6 t    1.7 m     4.5 m    10         150000   earlyNuclearPropulsion
+1981  YaRD-140*   USSR         140 kN     900 s    4.5 t    1.6 m     5.5 m    30         150000   improvedNuclearPropulsion
+1981  YaRD-250*   USSR         250 kN     890 s    6.5 t    2.0 m     6.5 m    30         100000   improvedNuclearPropulsion
 2000  NTR-1*      USA          330 kN     905 s    8.5 t    2.4 m     8.5 m    60         150000   advancedNuclearPropulsion
 2005  RD-0410M    Russia       196 kN     915 s    5.5 t    1.7 m     5.5 m    20         250000   advancedNuclearPropulsion
 2010  RD-0415     Russia       392 kN     925 s    8.0 t    2.4 m     7.5 m    60         150000   efficientNuclearPropulsion
@@ -207,6 +208,25 @@ Year  Config      Country      Thrust     Isp      Mass     Nozzle    Length   I
   NTR-B      NTP-110 uprated with a longer-life reactor and radiation shielding for crewed vehicles. Heavier than the NTP-110. Uses the NTP-110 model with a radiation shield added.
   NTW-100    Nuclear engine that runs on plain water, so tugs can refuel from ice on the Moon or asteroids.
   NTP-450    Advanced high-thrust reactor engine for fast crewed Mars transports. Very high core temperature and restart capability.
+  Dumbo      Real 1955-59 Los Alamos design, never built. Folded flow: hydrogen runs outward through stacked fuel washers, so the reactor is short and light. Its own model, Kiwi-era style: short, wide bare-aluminium vessel with bolted flanges, drum drives on the dome, stainless tube-bundle nozzle fed from an exit torus, hot-bleed turbopump.
+
+
+BIMODAL ENGINES - two modes, switched in flight (RealFuels ModuleBimodalEngineConfigs). The plume changes with the mode.
+
+Year  Config      Country      Mode            Propellant       Thrust     Isp       Mass     Nozzle    Ignitions  Unlock   Tech node
+2035  HET-40D*    Europe       High Thrust     Xenon            2.36 N     1800 s    88 kg    0.48 m    -          80000    elecPropulsionNF
+                               High Isp        Xenon            1.69 N     3000 s
+2040  TPE-3000*   USA          Tripropellant   LCH4+LH2+LOX     3000 kN    362 s     3.9 t    2.3 m     10         200000   stagedCombustionNF
+                               Hydrolox        LH2+LOX          1200 kN    452 s
+2040  NTR-LA*     Russia       NTR             LH2              150 kN     925 s     4.6 t    2.4 m     60         200000   nuclearPropulsionNF2
+                               LOX-Augmented   LH2+LOX (O/F 3)  450 kN     650 s
+2045  NTR-M*      USA          Hydrogen        LH2              110 kN     920 s     2.6 t    1.8 m     100        200000   nuclearPropulsionNF2
+                               Methane         LCH4             158 kN     610 s
+
+  HET-40D    Hall thruster with two operating points at the same 40 kW: high thrust for spirals and plane changes, high Isp for cruise. SPT-300 model with a second cathode, a power unit and a heavier magnet ring.
+  TPE-3000   Methane version of the RD-701 idea. Burns all three propellants off the pad, then shuts off the methane for a hydrolox upper-stage mode. BE-5 model with a separate insulated hydrogen turbopump, a second inlet and a hydrogen manifold on the nozzle.
+  NTR-LA     RD-0415 derivative. LOX-augmented NTR: oxygen injected into the nozzle burns with the hot hydrogen and triples thrust. For leaving the Moon or Mars, or fast departure burns. Its own model (LANTR layout): strut thrust frame, squat grey vessel, short hydrogen-cooled nozzle, LOX injection collar, long afterburning nozzle, two LOX pumps and one LH2 pump.
+  NTR-M      Same reactor, two propellants. Methane gives more thrust and keeps far longer than hydrogen, and can be made on Mars. Its own model (SNRE style): strut frame, ring of drum drives, panelled vessel, LH2 and LCH4 turbopumps side by side (orange and blue bands) feeding one mode-selector valve and a single feed line, black regen nozzle with a smooth radiation-cooled extension.
 
 
 ELECTRIC (Xenon, lithium for the LiT-500, argon for the AHT-50)
