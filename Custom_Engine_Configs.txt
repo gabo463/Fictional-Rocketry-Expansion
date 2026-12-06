@@ -1,4 +1,4 @@
-CUSTOM ENGINE CONFIGS (72)
+CUSTOM ENGINE CONFIGS (70)
 Source: Custom-Engines mod (all of them are in it)
 * = its stats are first estimates (real engines use published numbers where there are any).
 Thrust and Isp are vacuum values. Unlock = ECM cost.
@@ -107,7 +107,7 @@ Year  Config      Country      Upgrade of  Part         Thrust     Isp      Mass
 
 
 ============================================================
-PART 2: BRAND NEW ENGINES (46) - not in ROEngines or ROEE, needs a new model
+PART 2: BRAND NEW ENGINES (44) - not in ROEngines or ROEE, needs a new model
 ============================================================
 
 KEROLOX (RP-1 + LOX)
@@ -132,12 +132,14 @@ Year  Config      Country      Thrust     Isp      Mass     Nozzle    Length   I
 2035  FFSC-3300*  USA          3300 kN    355 s    1.8 t    1.7 m     3.6 m    unlimited  150000   stagedCombustionNF
 2040  BE-5*       USA          4000 kN    345 s    3.6 t    2.3 m     4.4 m    unlimited  120000   stagedCombustionNF
 2040  AS-1500*    Germany      1500 kN    350 s    1.6 t    2.4 m     1.8 m    unlimited  150000   stagedCombustionNF
+2045  RDA-1000*   USA          1000 kN    368 s    1.4 t    2.3 m     1.7 m    5          200000   stagedCombustionNF
 
   MV-600     Mid-size methalox vacuum engine for upper stages and tugs. Fills the gap between the M10 and the Raptor Vacuum.
   Prometheus Real engine in development. Cheap reusable booster engine for Europe's next rockets.
   FFSC-3300  Speculative full-flow staged combustion methalox engine. Very high chamber pressure and low mass, with the best Isp of any methalox option here.
   BE-5       Larger successor to the BE-4R for heavy and super-heavy boosters. Higher chamber pressure and a longer rated life.
   AS-1500    Methalox aerospike that stays efficient from the ground to space. For single-stage and reusable ships. Nozzle size is its width.
+  RDA-1000   Rotating detonation aerospike (338 s at sea level). A spinning detonation wave in a short ring-shaped channel fires straight onto the spike, so it beats the AS-1500 at every altitude in a shorter, lighter engine. Experimental: lower reliability, 400 s rated life. Unlock needs the AS-1500 and RDE-110. Its own model: strut cone, two turbopumps and a gas generator under the mount, gold-foil-wrapped fuel and LOX manifolds over a ring of 48 injector feeds, bolted top plate, steel-tube channel wall with flanges and stiffener ribs, four pre-detonators, two turbine exhaust ducts down the sides, truncated spike with 40 brazed coolant tubes. Nozzle size is its width.
 
 
 HYDROLOX (LH2 + LOX)
@@ -164,12 +166,14 @@ Year  Config      Country      Fuel         Thrust     Isp      Mass     Nozzle 
 2035  ML-120*     China        LCH4+LOX     120 kN     365 s    220 kg   1.3 m     2.5 m    50         80000    orbitalRocketryNF
 2040  HL-200*     Japan        LH2+LOX      200 kN     455 s    420 kg   1.6 m     3.0 m    50         100000   hydroloxNF
 2045  CO-100*     USA          CO+LOX       100 kN     280 s    230 kg   1.0 m     2.1 m    50         120000   orbitalRocketryNF
+2035  AL-80*      Europe       MMH+MON3     80 kN      330 s    300 kg   1.2 m     0.9 m    60         80000    orbitalRocketryNF
 
   SL-45      Simple engine with no pumps, for getting crews back off the surface. Its fuel keeps for months without boiling off.
   TL-50      Mounted high on a big lander for the last moments of a Moon landing, so the exhaust kicks up less dust.
   ML-120     Mars lander engine for landing and taking off again. Deep throttling and many restarts.
   HL-200     Heavy cargo lander engine for the Moon. Much stronger than the BE-7, with deep throttling.
   CO-100     For short hops on Mars. Both propellants can be made from the Martian air.
+  AL-80      Lander aerospike (300 s at sea level). Under a metre tall, so a lander can sit low, and it keeps its Isp in the Martian air. Its own model: twelve thrust cells (injector head, niobium chamber, heat-tinted radiation-cooled bell) hanging from a bolted ring plate, each with its throttle valve, two gold-foil-wrapped manifolds, two turbopumps and a gas generator inside the ring, short truncated plug with 24 coolant tubes. Nozzle size is its width.
 
 
 ORBITAL MANEUVERING ENGINES
@@ -199,6 +203,7 @@ Year  Config      Country      Thrust     Isp      Mass     Nozzle    Length   I
 2040  NTR-B*      USA          125 kN     930 s    3.6 t    1.8 m     7.5 m    100        80000    nuclearPropulsionNF2
 2045  NTW-100*    USA          100 kN     370 s    2.4 t    1.4 m     5.0 m    100        150000   nuclearPropulsionNF2
 2050  NTP-450*    USA          450 kN     1000 s   8.0 t    3.0 m     9.0 m    150        350000   nuclearPropulsionNF2
+2050  NTA-350*    USA          350 kN     900 s    8.5 t    2.7 m     5.1 m    20         300000   nuclearPropulsionNF2
 
   YaRD-140   Makes 10 kW of electricity between burns, cooled by a ring of radiator panels.
   YaRD-250   Mid-size nuclear engine. Fills the gap between the YaRD-140 and the big RD-0411.
@@ -208,14 +213,13 @@ Year  Config      Country      Thrust     Isp      Mass     Nozzle    Length   I
   NTR-B      NTP-110 uprated with a longer-life reactor and radiation shielding for crewed vehicles. Heavier than the NTP-110. Uses the NTP-110 model with a radiation shield added.
   NTW-100    Nuclear engine that runs on plain water, so tugs can refuel from ice on the Moon or asteroids.
   NTP-450    Advanced high-thrust reactor engine for fast crewed Mars transports. Very high core temperature and restart capability.
+  NTA-350    Nuclear aerospike (720 s at sea level, where bell NTRs drop below 400 s). Can lift off from Earth or Mars, and much shorter than other NTRs. Bigger and later than the BDB NERVA aerospike variant (that one is NERVA NRX-class, only with Bluedog). Unlock needs the NTP-450. Its own model: ring-shaped reactor around a central well, strut frame, 16 drum drives on the arched top, two LH2 turbopumps feeding a coolant torus at the cowl, glowing annular throat, bolted flanges, instrument box, truncated spike with 56 brazed coolant tubes. Nozzle size is its width.
   Dumbo      Real 1955-59 Los Alamos design, never built. Folded flow: hydrogen runs outward through stacked fuel washers, so the reactor is short and light. Its own model, Kiwi-era style: short, wide bare-aluminium vessel with bolted flanges, drum drives on the dome, stainless tube-bundle nozzle fed from an exit torus, hot-bleed turbopump.
 
 
 BIMODAL ENGINES - two modes, switched in flight (RealFuels ModuleBimodalEngineConfigs). The plume changes with the mode.
 
 Year  Config      Country      Mode            Propellant       Thrust     Isp       Mass     Nozzle    Ignitions  Unlock   Tech node
-2035  HET-40D*    Europe       High Thrust     Xenon            2.36 N     1800 s    88 kg    0.48 m    -          80000    elecPropulsionNF
-                               High Isp        Xenon            1.69 N     3000 s
 2040  TPE-3000*   USA          Tripropellant   LCH4+LH2+LOX     3000 kN    362 s     3.9 t    2.3 m     10         200000   stagedCombustionNF
                                Hydrolox        LH2+LOX          1200 kN    452 s
 2040  NTR-LA*     Russia       NTR             LH2              150 kN     925 s     4.6 t    2.4 m     60         200000   nuclearPropulsionNF2
@@ -223,26 +227,18 @@ Year  Config      Country      Mode            Propellant       Thrust     Isp  
 2045  NTR-M*      USA          Hydrogen        LH2              110 kN     920 s     2.6 t    1.8 m     100        200000   nuclearPropulsionNF2
                                Methane         LCH4             158 kN     610 s
 
-  HET-40D    Hall thruster with two operating points at the same 40 kW: high thrust for spirals and plane changes, high Isp for cruise. SPT-300 model with a second cathode, a power unit and a heavier magnet ring.
   TPE-3000   Methane version of the RD-701 idea. Burns all three propellants off the pad, then shuts off the methane for a hydrolox upper-stage mode. BE-5 model with a separate insulated hydrogen turbopump, a second inlet and a hydrogen manifold on the nozzle.
   NTR-LA     RD-0415 derivative. LOX-augmented NTR: oxygen injected into the nozzle burns with the hot hydrogen and triples thrust. For leaving the Moon or Mars, or fast departure burns. Its own model (LANTR layout): strut thrust frame, squat grey vessel, short hydrogen-cooled nozzle, LOX injection collar, long afterburning nozzle, two LOX pumps and one LH2 pump.
   NTR-M      Same reactor, two propellants. Methane gives more thrust and keeps far longer than hydrogen, and can be made on Mars. Its own model (SNRE style): strut frame, ring of drum drives, panelled vessel, LH2 and LCH4 turbopumps side by side (orange and blue bands) feeding one mode-selector valve and a single feed line, black regen nozzle with a smooth radiation-cooled extension.
 
 
-ELECTRIC (Xenon, lithium for the LiT-500, argon for the AHT-50)
+ELECTRIC (Xenon)
 
 Year  Config      Country      Thrust     Isp      Mass     Diameter  Length   Power      Unlock   Tech node
 2020  ID-500M     Russia       1.02 N     7500 s   100 kg   0.70 m    0.35 m   50 kW      40000    elecPropulsion2019
 2025  TEM-1       Russia       5.24 N     7000 s   450 kg   1.9 m     0.8 m    250 kW     500000   elecPropulsionNF
 2035  TEM-2       Russia       10.20 N    7500 s   800 kg   2.7 m     0.8 m    500 kW     300000   elecPropulsionNF
-2050  LiT-500*    Russia       15.3 N     4000 s   750 kg   0.6 m     1.2 m    500 kW     300000   elecPropulsionNF
 2055  TEM-3       Russia       19.88 N    8000 s   1300 kg  3.6 m     0.8 m    1000 kW    400000   colonization2051ElecProp
-2030  SPT-200     Russia       0.73 N     2500 s   38 kg    0.32 m    0.18 m   15 kW      30000    elecPropulsionNF
-2032  AHT-50*     China        2.24 N     2500 s   110 kg   0.6 m     0.3 m    50 kW      60000    elecPropulsionNF
-2045  SPT-300     Russia       1.26 N     3000 s   66 kg    0.48 m    0.25 m   30 kW      50000    elecPropulsionNF
-
-  AHT-50     Argon Hall thruster for cargo tugs. Argon is far cheaper than xenon.
-  LiT-500    Lithium plasma thruster for big cargo tugs. High thrust for an electric engine, but it needs a 500 kW reactor.
 
 
 
@@ -260,6 +256,9 @@ Minimum throttle
   ML-120      24 kN (20%)
   HL-200      20 kN (10%)
   CO-100      30 kN (30%)
+  RDA-1000    500 kN (50%)
+  AL-80       12 kN (15%)
+  NTA-350     175 kN (50%)
 
 Changes to existing RO engines (already in the mod)
   ID-500      34.8 kg -> 77 kg (2.2 kg/kW), so the ID-500M and TEM engines are real upgrades
