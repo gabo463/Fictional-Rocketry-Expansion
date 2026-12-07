@@ -229,7 +229,7 @@ Year  Config      Country      Mode            Propellant       Thrust     Isp  
 
   TPE-3000   Methane version of the RD-701 idea. Burns all three propellants off the pad, then shuts off the methane for a hydrolox upper-stage mode. BE-5 model with a separate insulated hydrogen turbopump, a second inlet and a hydrogen manifold on the nozzle.
   NTR-LA     RD-0415 derivative. LOX-augmented NTR: oxygen injected into the nozzle burns with the hot hydrogen and triples thrust. For leaving the Moon or Mars, or fast departure burns. Its own model (LANTR layout): strut thrust frame, squat grey vessel, short hydrogen-cooled nozzle, LOX injection collar, long afterburning nozzle, two LOX pumps and one LH2 pump.
-  NTR-M      Same reactor, two propellants. Methane gives more thrust and keeps far longer than hydrogen, and can be made on Mars. Its own model (SNRE style): strut frame, ring of drum drives, panelled vessel, LH2 and LCH4 turbopumps side by side (orange and blue bands) feeding one mode-selector valve and a single feed line, black regen nozzle with a smooth radiation-cooled extension.
+  NTR-M      Same reactor, two propellants. Methane gives more thrust and keeps far longer than hydrogen, and can be made on Mars. Its own model (SNRE style): strut frame, ring of drum drives, panelled vessel, LH2 and LCH4 turbopumps side by side (gold and silver bands) feeding one mode-selector valve and a single feed line, black regen nozzle with a smooth radiation-cooled extension.
 
 
 ELECTRIC (Xenon)
