@@ -1,4 +1,4 @@
-CUSTOM ENGINE CONFIGS (70)
+CUSTOM ENGINE CONFIGS (74)
 Source: Custom-Engines mod (all of them are in it)
 * = its stats are first estimates (real engines use published numbers where there are any).
 Thrust and Isp are vacuum values. Unlock = ECM cost.
@@ -107,7 +107,7 @@ Year  Config      Country      Upgrade of  Part         Thrust     Isp      Mass
 
 
 ============================================================
-PART 2: BRAND NEW ENGINES (44) - not in ROEngines or ROEE, needs a new model
+PART 2: BRAND NEW ENGINES (48) - not in ROEngines or ROEE, needs a new model
 ============================================================
 
 KEROLOX (RP-1 + LOX)
@@ -217,6 +217,20 @@ Year  Config      Country      Thrust     Isp      Mass     Nozzle    Length   I
   Dumbo      Real 1955-59 Los Alamos design, never built. Folded flow: hydrogen runs outward through stacked fuel washers, so the reactor is short and light. Its own model, Kiwi-era style: short, wide bare-aluminium vessel with bolted flanges, drum drives on the dome, stainless tube-bundle nozzle fed from an exit torus, hot-bleed turbopump.
 
 
+ADVANCED NUCLEAR - liquid core and gas core (LH2; the open-cycle gas cores also lose some uranium with the exhaust)
+
+Year  Config      Country      Core           Thrust     Isp      Mass     Nozzle    Length   Ignitions  Unlock   Tech node
+2045  LARS*       USA          liquid         220 kN     1550 s   9.0 t    2.2 m     6.0 m    20         300000   nuclearPropulsionNF2
+2055  DCNR*       USA          liquid droplet 300 kN     1900 s   12 t     2.5 m     7.0 m    20         400000   colonization2051NuclearProp
+2060  RD-0490*    Russia       gas, 7 cells   400 kN     2400 s   25 t     7x 0.84 m 9.0 m    60         500000   colonization2051NuclearProp
+2060  PCR-500*    USA          gas            500 kN     2200 s   30 t     3.2 m     9.5 m    60         500000   colonization2051NuclearProp
+
+  LARS       After Brookhaven's 1991 Liquid Annular Reactor System: spinning drums hold molten uranium carbide against their walls and the hydrogen bubbles through the melt. A later, lighter take on the rotating-drum idea of RO's 1968 LRC LNTR and the Princeton LNTR. Unlock needs the NTP-450. Its own model, clean near-future flight hardware: smooth drum vessel with a raised hydrogen plenum jacket and slim rings, six low drum-spin motor pods on the dome, two LH2 turbopumps feeding the plenum manifold and the coolant manifold at the top of a smooth regen bell.
+  DCNR       After the University of Florida droplet-core studies: molten uranium sprayed as droplets into a spherical chamber, caught again by a vortex separator and sent back by electromagnetic pumps. Loses a little uranium (H2:U 1000 by mass). Unlock needs LARS. Its own model: big sphere on a vaned separator cone, three uranium return loops with EM pump boxes and an injector ring, two LH2 turbopumps, long regen bell.
+  RD-0490    Fictional later generation of the Keldysh Centre (Ievlev) gas-phase work behind RO's RD-600: seven cavities of fissioning uranium gas, each held off its porous wall by hydrogen, each with its own nozzle. Open cycle (H2:U 200 by mass, ~0.085 kg/s uranium at full thrust; carries 30 units). Its own model: heavy moderator drum with cooling hoops and bolted flanges, porous-wall feed ring with six risers and cell valves, 12 drum drives, two big turbopumps, cluster of seven bells (seven thrustTransforms).
+  PCR-500    Fictional smaller descendant of the NASA Lewis spherical-cavity reactor (RO's OpenCycleGasCore) using LANL uranium-gas cavity experience: hydrogen injected through the porous cavity wall all round. Open cycle (H2:U 150 by mass, ~0.15 kg/s uranium; carries 40 units). Unlock needs the RD-0490. Its own model: caged sphere (latitude manifolds, 24 meridian feed lines), bolted reflector belt, regen bell with a long smooth extension, two turbopumps.
+
+
 BIMODAL ENGINES - two modes, switched in flight (RealFuels ModuleBimodalEngineConfigs). The plume changes with the mode.
 
 Year  Config      Country      Mode            Propellant       Thrust     Isp       Mass     Nozzle    Ignitions  Unlock   Tech node
@@ -259,6 +273,10 @@ Minimum throttle
   RDA-1000    500 kN (50%)
   AL-80       12 kN (15%)
   NTA-350     175 kN (50%)
+  LARS        110 kN (50%)
+  DCNR        150 kN (50%)
+  RD-0490     160 kN (40%)
+  PCR-500     200 kN (40%)
 
 Changes to existing RO engines (already in the mod)
   ID-500      34.8 kg -> 77 kg (2.2 kg/kW), so the ID-500M and TEM engines are real upgrades
