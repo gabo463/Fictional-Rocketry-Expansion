@@ -152,7 +152,7 @@ Year  Config      Country      Thrust     Isp      Mass     Nozzle    Length   I
 2045  RDE-110*    Japan        110 kN     480 s    260 kg   1.7 m     2.9 m    20         200000   hydroloxNF
 
   RZ-100     Big British hydrolox engine for heavy rocket cores.
-  RL-80      New expander cycle engine for heavy upper stages. A big step in thrust over the RL10 with the same expander simplicity.
+  RL-80      New expander cycle engine for heavy upper stages. A big step in thrust over the RL10 with the same expander simplicity. Two-piece carbon-carbon nozzle extension: 2.6 m long stowed, slides out to 4.7 m when staged (needs ROEngines for the deploy).
   CH-240     Big, simple gas generator core engine. Polished regen bell with ablative extension panels and separate LH2 and LOX turbopumps.
   LE-11      Successor to Japan's LE-5 for upper stages, with more thrust and better Isp.
   RDE-110    Experimental upper-stage engine that burns its fuel in a spinning shockwave (rotating detonation).
