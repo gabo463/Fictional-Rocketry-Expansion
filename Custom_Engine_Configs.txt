@@ -114,28 +114,28 @@ KEROLOX (RP-1 + LOX)
 
 Year  Config      Country      Thrust     Isp      Mass     Nozzle    Length   Ignitions  Unlock   Tech node
 1995  LE-20*      Japan        1200 kN    300 s    1.3 t    1.3 m     3.1 m    1          60000    orbitalRocketry1992
-2022  KRE-075*    South Korea  744 kN     298.6 s  1.0 t    1.0 m     2.9 m    1          50000    orbitalRocketry2019
-2028  SE-2000*    India        2030 kN    335 s    2.7 t    1.5 m     3.8 m    1          120000   stagedCombustion2019
-2030  YF-130*     China        5400 kN    335 s    7.0 t    2x 1.8 m  4.5 m    1          200000   stagedCombustionNF
+2022  KR-90*      Fictional    900 kN     305 s    1.1 t    1.2 m     3.1 m    3          60000    orbitalRocketryNF
+2028  ISC-1800*   Fictional    1800 kN    336 s    2.3 t    1.6 m     3.75 m   1          120000   stagedCombustion2019
+2030  QL-600*     Fictional    6000 kN    337 s    8.6 t    4x 1.1 m  4.3 m    1          220000   stagedCombustionNF
 
   LE-20      Kerolox engine for Japanese boosters.
-  KRE-075    Real engine. Powers South Korea's Nuri rocket.
-  SE-2000    Real engine in development for India's LVM3 rocket and its successors.
-  YF-130     Real engine in development, with two nozzles. Built for China's super-heavy rockets.
+  KR-90      Gas generator booster engine with throttling and restarts. Turbine exhaust feeds a ring manifold that film-cools the nozzle extension, F-1 style.
+  ISC-1800   Oxygen-rich staged combustion booster engine. One chamber on a bellows gimbal with a side turbopump and preburner.
+  QL-600     Four-chamber staged combustion engine for super-heavy boosters. One central turbopump and two preburners feed four gimballed chambers.
 
 
 METHALOX (LCH4 + LOX)
 
 Year  Config      Country      Thrust     Isp      Mass     Nozzle    Length   Ignitions  Unlock   Tech node
 2030  MV-600*     Europe       600 kN     372 s    650 kg   2.0 m     3.8 m    30         100000   stagedCombustionNF
-2030  Prometheus* Europe       1080 kN    330 s    1.3 t    1.3 m     2.9 m    5          80000    orbitalRocketryNF
+2030  EM-1200*    Fictional    1200 kN    335 s    1.45 t   1.3 m     3.0 m    10         90000    orbitalRocketryNF
 2035  FFSC-3300*  USA          3300 kN    355 s    1.8 t    1.7 m     3.6 m    unlimited  150000   stagedCombustionNF
 2040  BE-5*       USA          4000 kN    345 s    3.6 t    2.3 m     4.4 m    unlimited  120000   stagedCombustionNF
 2040  AS-1500*    Germany      1500 kN    350 s    1.6 t    2.4 m     1.8 m    unlimited  150000   stagedCombustionNF
 2045  RDA-1000*   USA          1000 kN    368 s    1.4 t    2.3 m     1.7 m    5          200000   stagedCombustionNF
 
   MV-600     Mid-size methalox vacuum engine for upper stages and tugs. Fills the gap between the M10 and the Raptor Vacuum.
-  Prometheus Real engine in development. Cheap reusable booster engine for Europe's next rockets.
+  EM-1200    Cheap reusable gas generator booster engine. Throttles to 30% and restarts many times for propulsive landing.
   FFSC-3300  Speculative full-flow staged combustion methalox engine. Very high chamber pressure and low mass, with the best Isp of any methalox option here.
   BE-5       Larger successor to the BE-4R for heavy and super-heavy boosters. Higher chamber pressure and a longer rated life.
   AS-1500    Methalox aerospike that stays efficient from the ground to space. For single-stage and reusable ships. Nozzle size is its width.
@@ -146,14 +146,14 @@ HYDROLOX (LH2 + LOX)
 
 Year  Config      Country      Thrust     Isp      Mass     Nozzle    Length   Ignitions  Unlock   Tech node
 1982  RZ-100*     UK           1000 kN    430 s    1.5 t    2.0 m     3.6 m    1          80000    hydrolox1981
-2030  YF-90*      China        2200 kN    453 s    3.6 t    2.6 m     4.5 m    2          150000   FRSCNF
+2030  CH-240*     Fictional    2400 kN    420 s    3.2 t    2.5 m     4.4 m    1          140000   hydroloxNF
 2032  RL-80*      USA          356 kN     466 s    620 kg   2.7 m     4.7 m    45         100000   hydroloxNF
 2032  LE-11*      Japan        250 kN     460 s    430 kg   2.4 m     4.4 m    10         80000    hydroloxNF
 2045  RDE-110*    Japan        110 kN     480 s    260 kg   1.7 m     2.9 m    20         200000   hydroloxNF
 
   RZ-100     Big British hydrolox engine for heavy rocket cores.
   RL-80      New expander cycle engine for heavy upper stages. A big step in thrust over the RL10 with the same expander simplicity.
-  YF-90      Real engine in development. China's big hydrolox engine for heavy rockets.
+  CH-240     Big, simple gas generator core engine. Polished regen bell with ablative extension panels and separate LH2 and LOX turbopumps.
   LE-11      Successor to Japan's LE-5 for upper stages, with more thrust and better Isp.
   RDE-110    Experimental upper-stage engine that burns its fuel in a spinning shockwave (rotating detonation).
 
