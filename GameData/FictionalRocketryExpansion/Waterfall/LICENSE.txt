@@ -1,0 +1,11 @@
+The files in this folder are licensed CC BY-NC-SA 4.0
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+They are modified versions of plume templates and sound settings from:
+- Waterfall, https://github.com/post-kerbin-mining-corporation/Waterfall (many of the templates are by Zorg)
+- Realism Overhaul (ROWaterfall), https://github.com/KSP-RO/RealismOverhaul
+  rowaterfall-hydrolox-ssme, rowaterfall-ntr-1 (derived from BDB_nuclear_PBR_vac by Zorg, Bluedog Design Bureau)
+  and the rowaterfall-glow templates
+
+Changes: colours, brightness and size, new aerospike plumes, and everything written out in full so that
+only the Waterfall mod itself is needed.
