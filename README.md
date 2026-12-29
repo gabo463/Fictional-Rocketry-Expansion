@@ -6,34 +6,40 @@ It is built mainly for Realism Overhaul and RP-1, and also works in the stock ga
 
 ## Installation
 
-1. Install [Module Manager](https://github.com/sarbian/ModuleManager), which is required.
-2. Install any of the optional mods below.
+1. Install all of the dependencies below.
+2. Install any of the supported mods you want to use.
 3. Copy `GameData/FictionalRocketryExpansion` into the `GameData` folder of your KSP install.
 
 To update, delete the old `FictionalRocketryExpansion` folder before copying the new one.
 
-## Supported mods
+## Dependencies
 
-| Mod | What it adds |
+| Mod | What it is used for |
 | --- | --- |
+| [Module Manager](https://github.com/sarbian/ModuleManager) | Loads the mod's patches |
 | [Waterfall](https://github.com/post-kerbin-mining-corporation/Waterfall) | Engine plumes and sounds. No other plume pack is needed. |
 | B9PartSwitch | Removable mounts on many engines and colour options on most nuclear engines |
 | Resurfaced | PBR materials |
-| Community Resource Pack | Real propellants in a non-RO game: liquid methane, hydrogen, carbon monoxide and water |
+| Community Resource Pack | Real propellants: liquid methane, hydrogen, carbon monoxide and water |
+
+This mod does not include any tanks, so in a non-RO game you need another mod for tanks that hold these propellants.
+
+## Supported mods
+
+These are optional.
+
+| Mod | What it adds |
+| --- | --- |
 | Realism Overhaul | Realistic engine configs, with TestFlight or TestLite reliability data |
 | RP-1 | Tech tree placement, costs and unlock costs |
 | SystemHeat | Reactor waste heat for the nuclear engines (needs radiators) |
 | VAB Organizer | Sorts the engines into the right categories |
-
-Without Community Resource Pack or Realism Overhaul, the engines use stock Liquid Fuel and Oxidizer, and the water engine uses Ore. This mod does not include any tanks, so you need another mod for tanks that hold the real propellants.
 
 ## Engines
 
 These are the stock game values. Realism Overhaul uses its own configs. Where an engine has two modes, both are shown.
 
 ### Chemical
-
-Propellants are the ones used with Community Resource Pack or Realism Overhaul.
 
 | Engine | Propellants | Vacuum thrust (kN) | Vacuum ISP (s) | Role |
 | --- | --- | --- | --- | --- |
