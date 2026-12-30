@@ -41,6 +41,8 @@ These are the stock game values. Realism Overhaul uses its own configs. Where an
 
 ### Chemical
 
+![A crewed lander touching down on a rocky moon with a red planet behind it](Images/lander.jpg)
+
 | Engine | Propellants | Vacuum thrust (kN) | Vacuum ISP (s) | Role |
 | --- | --- | --- | --- | --- |
 | BE-5 | Methalox | 4000 | 345 | Heavy reusable boosters, successor to the BE-4 |
