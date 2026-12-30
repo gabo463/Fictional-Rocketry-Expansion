@@ -93,7 +93,7 @@ Each engine has at least one upgraded config. The mod also adds speculative upgr
 
 ## Roadmap
 
-See the [roadmap](.github/ROADMAP.md) for engines being considered for future updates.
+See the [roadmap](https://github.com/gabo463/Fictional-Rocketry-Expansion/wiki/Roadmap) for engines being considered for future updates.
 
 ## Credits and license
 
