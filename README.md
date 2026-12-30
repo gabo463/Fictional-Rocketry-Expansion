@@ -56,7 +56,7 @@ These are the stock game values. Realism Overhaul uses its own configs. Where an
 | RDA-1000 | Methalox | 1000 | 368 | Experimental rotating detonation aerospike |
 | HL-200 | Hydrolox | 200 | 364 | Heavy cargo landers |
 | ML-120 | Methalox | 120 | 365 | Mars landers and ascent vehicles |
-| CO-100 | Methalox | 100 | 340 | Mars surface hoppers |
+| MH-100 | Methalox | 100 | 340 | Mars surface hoppers |
 | TL-50 | Methalox | 50 | 335 | Final descent of large lunar landers |
 | SL-45 | Hypergolic | 45 | 318 | Pressure-fed crewed ascent stages |
 | OME-M | Methalox | 30 | 360 | Orbital maneuvering |
