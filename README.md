@@ -9,7 +9,7 @@ It is built mainly for Realism Overhaul and RP-1, and also works in the stock ga
 ## Installation
 
 1. Install all of the dependencies below.
-2. Install any of the supported mods you want to use.
+2. Install any of the recommended and supported mods you want to use.
 3. Copy `GameData/FictionalRocketryExpansion` into the `GameData` folder of your KSP install.
 
 To update, delete the old `FictionalRocketryExpansion` folder before copying the new one.
@@ -22,6 +22,9 @@ To update, delete the old `FictionalRocketryExpansion` folder before copying the
 - [Resurfaced](https://github.com/Tantares/Resurfaced)
 - [Shabby](https://github.com/KSPModdingLibs/Shabby), which also needs [Harmony](https://github.com/KSPModdingLibs/HarmonyKSP)
 - [Community Resource Pack](https://github.com/UmbraSpaceIndustries/CommunityResourcePack)
+
+## Recommended mods
+
 - [Cryo Tanks](https://github.com/post-kerbin-mining-corporation/CryoTanks) (not needed with Realism Overhaul)
 
 This mod does not include any tanks. Cryo Tanks covers liquid hydrogen and methane. In a non-RO game, the CO-100 and NTW-100 also need tanks from another mod for liquid carbon monoxide and water.
@@ -30,12 +33,10 @@ This mod does not include any tanks. Cryo Tanks covers liquid hydrogen and metha
 
 These are optional.
 
-| Mod | What it adds |
-| --- | --- |
-| Realism Overhaul | Realistic engine configs, with TestFlight or TestLite reliability data |
-| RP-1 | Tech tree placement, costs and unlock costs |
-| SystemHeat | Reactor waste heat for the nuclear engines (needs radiators) |
-| VAB Organizer | Sorts the engines into the right categories |
+- [Realism Overhaul](https://github.com/KSP-RO/RealismOverhaul)
+- [RP-1](https://github.com/KSP-RO/RP-1)
+- [SystemHeat](https://github.com/KSPModStewards/SystemHeat)
+- [VAB Organizer](https://github.com/KSPModStewards/VABOrganizer)
 
 ## Engines
 
