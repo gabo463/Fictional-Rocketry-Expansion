@@ -14,15 +14,13 @@ To update, delete the old `FictionalRocketryExpansion` folder before copying the
 
 ## Dependencies
 
-| Mod | What it is used for |
-| --- | --- |
-| [Module Manager](https://github.com/sarbian/ModuleManager) | Loads the mod's patches |
-| [Waterfall](https://github.com/post-kerbin-mining-corporation/Waterfall) | Engine plumes and sounds. No other plume pack is needed. |
-| B9PartSwitch | Removable mounts on many engines and colour options on most nuclear engines |
-| Resurfaced | PBR materials |
-| Community Resource Pack | Real propellants: liquid methane, hydrogen, carbon monoxide and water |
+- [Module Manager](https://github.com/sarbian/ModuleManager)
+- [Waterfall](https://github.com/post-kerbin-mining-corporation/Waterfall)
+- B9PartSwitch
+- Resurfaced
+- Community Resource Pack
 
-This mod does not include any tanks, so in a non-RO game you need another mod for tanks that hold these propellants.
+This mod does not include any tanks, so in a non-RO game you need another mod for tanks that hold the Community Resource Pack propellants.
 
 ## Supported mods
 
