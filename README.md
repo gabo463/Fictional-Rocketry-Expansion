@@ -18,11 +18,13 @@ To update, delete the old `FictionalRocketryExpansion` folder before copying the
 
 - [Module Manager](https://github.com/sarbian/ModuleManager)
 - [Waterfall](https://github.com/post-kerbin-mining-corporation/Waterfall)
-- B9PartSwitch
-- Resurfaced
-- Community Resource Pack
+- [B9PartSwitch](https://github.com/blowfishpro/B9PartSwitch)
+- [Resurfaced](https://github.com/Tantares/Resurfaced)
+- [Shabby](https://github.com/KSPModdingLibs/Shabby), which also needs [Harmony](https://github.com/KSPModdingLibs/HarmonyKSP)
+- [Community Resource Pack](https://github.com/UmbraSpaceIndustries/CommunityResourcePack)
+- [Cryo Tanks](https://github.com/post-kerbin-mining-corporation/CryoTanks) (not needed with Realism Overhaul)
 
-This mod does not include any tanks, so in a non-RO game you need another mod for tanks that hold the Community Resource Pack propellants.
+This mod does not include any tanks. Cryo Tanks covers liquid hydrogen and methane. In a non-RO game, the CO-100 and NTW-100 also need tanks from another mod for liquid carbon monoxide and water.
 
 ## Supported mods
 
