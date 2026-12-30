@@ -36,6 +36,7 @@ These are optional.
 - [Realism Overhaul](https://github.com/KSP-RO/RealismOverhaul)
 - [RP-1](https://github.com/KSP-RO/RP-1)
 - [SystemHeat](https://github.com/KSPModStewards/SystemHeat)
+- [Community Tech Tree](https://github.com/post-kerbin-mining-corporation/CommunityTechTree)
 - [VAB Organizer](https://github.com/KSPModStewards/VABOrganizer)
 
 ![A crewed lander touching down on a rocky moon with a red planet behind it](https://raw.githubusercontent.com/wiki/gabo463/Fictional-Rocketry-Expansion/images/lander.jpg)
@@ -53,6 +54,8 @@ Each engine has at least one upgraded config. The mod also adds speculative upgr
 See the [roadmap](https://github.com/gabo463/Fictional-Rocketry-Expansion/wiki/Roadmap) for engines being considered for future updates.
 
 ## Credits and license
+
+This mod is licensed under the [MIT License](LICENSE), except for the plumes.
 
 - The plumes are modified from Waterfall templates (many by Zorg) and Realism Overhaul's ROWaterfall. The files in the `Waterfall` folder are licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). See [its license file](GameData/FictionalRocketryExpansion/Waterfall/LICENSE.txt) for details.
 
