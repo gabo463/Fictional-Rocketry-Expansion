@@ -1,5 +1,7 @@
 # Fictional Rocketry Expansion
 
+![A nuclear-powered ship firing its engine above a cratered red world](Images/cover.jpg)
+
 A Kerbal Space Program mod that adds 30 speculative rocket engines: 14 chemical and 16 nuclear. Some extend real engine families, some are based on concepts that were studied but never flown, and the rest are invented.
 
 It is built mainly for Realism Overhaul and RP-1, and also works in the stock game.
