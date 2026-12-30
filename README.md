@@ -38,53 +38,7 @@ These are optional.
 - [SystemHeat](https://github.com/KSPModStewards/SystemHeat)
 - [VAB Organizer](https://github.com/KSPModStewards/VABOrganizer)
 
-## Engines
-
-These are the stock game values. Realism Overhaul uses its own configs. Where an engine has two modes, both are shown.
-
-### Chemical
-
 ![A crewed lander touching down on a rocky moon with a red planet behind it](https://raw.githubusercontent.com/wiki/gabo463/Fictional-Rocketry-Expansion/images/lander.jpg)
-
-| Engine | Propellants | Vacuum thrust (kN) | Vacuum ISP (s) | Role |
-| --- | --- | --- | --- | --- |
-| BE-5 | Methalox | 4000 | 345 | Heavy reusable boosters, successor to the BE-4 |
-| FFSC-3300 | Methalox | 3300 | 355 | Full-flow staged combustion booster engine |
-| TPE-3000 | Methane, hydrogen and oxygen / hydrolox | 3000 / 1200 | 330 / 362 | Tripropellant, switches to hydrolox during ascent |
-| AS-1500 | Methalox | 1500 | 350 | Aerospike for single-stage and reusable vehicles |
-| EM-1200 | Methalox | 1200 | 335 | Low-cost reusable booster engine |
-| RDA-1000 | Methalox | 1000 | 368 | Experimental rotating detonation aerospike |
-| HL-200 | Hydrolox | 200 | 364 | Heavy cargo landers |
-| ML-120 | Methalox | 120 | 365 | Mars landers and ascent vehicles |
-| MH-100 | Methalox | 100 | 340 | Mars surface hoppers |
-| TL-50 | Methalox | 50 | 335 | Final descent of large lunar landers |
-| SL-45 | Hypergolic | 45 | 318 | Pressure-fed crewed ascent stages |
-| OME-M | Methalox | 30 | 360 | Orbital maneuvering |
-| OME-S | Hypergolic | 30 | 340 | Orbital maneuvering |
-| OME-H | Hydrolox | 10 | 348 | Orbital maneuvering for depots and cryogenic stages |
-
-### Nuclear
-
-All use hydrogen unless noted. Most are meant for use in space and perform poorly at sea level.
-
-| Engine | Type | Vacuum thrust (kN) | Vacuum ISP (s) | Notes |
-| --- | --- | --- | --- | --- |
-| YaRD-140 | Solid core | 140 | 880 | Also generates electricity between burns |
-| YaRD-150K | Solid core | 150 / 555 | 925 / 576 | Oxygen injection for high thrust |
-| YaRD-250 | Solid core | 250 | 860 | Fast start for short, hard burns |
-| YaRD-300D | Solid core | 300 / 120 | 840 / 950 | High-thrust and high-ISP modes |
-| CNR-110 | Solid core | 110 | 905 | Main and maneuvering engine in one, throttles to 5% |
-| CNR-220 | Solid core | 220 | 870 | Long life, for reusable tugs |
-| RD-0420 | Solid core | 450 | 960 | Fast Mars transfers |
-| NTP-450 | Solid core | 450 | 1000 | Fast crewed Mars transfers |
-| NTR-M | Solid core | 110 / 158 | 920 / 610 | Runs on hydrogen or methane |
-| NTW-100 | Solid core | 100 / 43 | 370 / 850 | Runs on water or hydrogen |
-| NTA-350 | Solid core aerospike | 350 / 1050 | 900 / 632 | Works at sea level, oxygen injection for liftoff |
-| Dumbo | Solid core | 200 | 810 | Los Alamos folded-flow concept from the 1950s |
-| LARS | Liquid core | 220 | 1550 | Based on a 1991 Brookhaven proposal |
-| DCNR | Droplet core | 300 | 1900 | Based on University of Florida studies |
-| PCR-500 | Open cycle gas core | 500 | 2200 | Descended from NASA Lewis cavity reactor studies |
-| RD-0490 | Open cycle gas core | 400 | 2400 | Seven cavities, each with its own nozzle |
 
 ## Realism Overhaul and RP-1
 
