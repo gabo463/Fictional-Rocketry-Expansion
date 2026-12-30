@@ -8,7 +8,7 @@ The figures are the ones published for the real concepts, not in-game values.
 
 ### Pulsed Plasma Rocket
 
-![Silhouette of a ship with a wire-frame magnetic nozzle](Images/roadmap-pulsed-plasma-rocket.webp)
+![Silhouette of a ship with a wire-frame magnetic nozzle](.github/images/roadmap-pulsed-plasma-rocket.webp)
 
 - **Based on:** a [NASA-funded study by Howe Industries](https://www.nasa.gov/directorates/stmd/niac/niac-studies/pulsed-plasma-rocket-ppr-shielded-fast-transits-for-humans-to-mars/), derived from the Pulsed Fission-Fusion concept
 - **How it works:** turns fission fuel into bursts of plasma, which a magnetic nozzle directs out of the back
@@ -17,7 +17,7 @@ The figures are the ones published for the real concepts, not in-game values.
 
 ### Magnetic Reconnection Thruster
 
-![Long truss ship with a glowing purple octagonal dish](Images/roadmap-reconnection-thruster.webp)
+![Long truss ship with a glowing purple octagonal dish](.github/images/roadmap-reconnection-thruster.webp)
 
 - **Based on:** a [concept by Fatima Ebrahimi](https://phys.org/news/2021-01-concept-rocket-thruster-exploits-mechanism.html) at the Princeton Plasma Physics Laboratory
 - **How it works:** magnetic field lines snap and reconnect, as in solar flares, throwing out bubbles of plasma
@@ -26,7 +26,7 @@ The figures are the ones published for the real concepts, not in-game values.
 
 ### Interstellar engine
 
-![Ship with a white beam, a round shield and a large red cone](Images/roadmap-interstellar-engine.jpg)
+![Ship with a white beam, a round shield and a large red cone](.github/images/roadmap-interstellar-engine.jpg)
 
 - **Based on:** to be confirmed
 - **Role:** the long-term goal, an engine for very large ships leaving the solar system

@@ -1,6 +1,6 @@
 # Fictional Rocketry Expansion
 
-![A nuclear-powered ship firing its engine above a cratered red world](Images/cover.jpg)
+![A nuclear-powered ship firing its engine above a cratered red world](.github/images/cover.jpg)
 
  Adds 30 speculative rocket engines: 14 chemical and 16 nuclear. Some extend real engine families, some are based on concepts that were studied but never flown, and the rest are invented.
 
@@ -41,7 +41,7 @@ These are the stock game values. Realism Overhaul uses its own configs. Where an
 
 ### Chemical
 
-![A crewed lander touching down on a rocky moon with a red planet behind it](Images/lander.jpg)
+![A crewed lander touching down on a rocky moon with a red planet behind it](.github/images/lander.jpg)
 
 | Engine | Propellants | Vacuum thrust (kN) | Vacuum ISP (s) | Role |
 | --- | --- | --- | --- | --- |
