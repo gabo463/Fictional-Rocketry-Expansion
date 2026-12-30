@@ -27,7 +27,7 @@ To update, delete the old `FictionalRocketryExpansion` folder before copying the
 
 - [Cryo Tanks](https://github.com/post-kerbin-mining-corporation/CryoTanks) (not needed with Realism Overhaul)
 
-This mod does not include any tanks. Cryo Tanks covers liquid hydrogen and methane. In a non-RO game, the CO-100 and NTW-100 also need tanks from another mod for liquid carbon monoxide and water.
+This mod does not include any tanks. Cryo Tanks covers liquid hydrogen and methane. In a non-RO game, the NTW-100 also needs water tanks from another mod.
 
 ## Supported mods
 
@@ -56,7 +56,7 @@ These are the stock game values. Realism Overhaul uses its own configs. Where an
 | RDA-1000 | Methalox | 1000 | 368 | Experimental rotating detonation aerospike |
 | HL-200 | Hydrolox | 200 | 364 | Heavy cargo landers |
 | ML-120 | Methalox | 120 | 365 | Mars landers and ascent vehicles |
-| CO-100 | Carbon monoxide and oxygen | 100 | 270 | Mars hoppers fuelled from the atmosphere |
+| CO-100 | Methalox | 100 | 340 | Mars surface hoppers |
 | TL-50 | Methalox | 50 | 335 | Final descent of large lunar landers |
 | SL-45 | Hypergolic | 45 | 318 | Pressure-fed crewed ascent stages |
 | OME-M | Methalox | 30 | 360 | Orbital maneuvering |
