@@ -19,14 +19,14 @@ The figures are the ones published for the real concepts, not in-game values.
 
 ![Long truss ship with a glowing purple octagonal dish](Images/roadmap-reconnection-thruster.webp)
 
-- **Based on:** a [concept by Fatima Ebrahimi](https://nersc.gov/news-publications/nersc-news/science-news/2021/nersc-aids-pppl-in-plasma-rocket-breakthrough) at the Princeton Plasma Physics Laboratory
+- **Based on:** a [concept by Fatima Ebrahimi](https://phys.org/news/2021-01-concept-rocket-thruster-exploits-mechanism.html) at the Princeton Plasma Physics Laboratory
 - **How it works:** magnetic field lines snap and reconnect, as in solar flares, throwing out bubbles of plasma
 - **Published figures:** exhaust speeds of hundreds of kilometers per second, with thrust adjusted by changing the magnetic field
 - **Role:** long trips to the outer planets
 
 ### Interstellar engine
 
-![Ship with a white beam, a round shield and a large red cone](Images/roadmap-interstellar-engine.webp)
+![Ship with a white beam, a round shield and a large red cone](Images/roadmap-interstellar-engine.jpg)
 
 - **Based on:** to be confirmed
 - **Role:** the long-term goal, an engine for very large ships leaving the solar system
