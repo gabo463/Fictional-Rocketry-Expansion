@@ -89,6 +89,10 @@ Each engine has at least one upgraded config. The mod also adds speculative upgr
 - **Russia:** RD-175, RD-191R, RD-0146V
 - **Europe:** RZ.2-Mk5, RZ20-Mk3, HM-7C, Viking-7
 
+## Roadmap
+
+See the [roadmap](ROADMAP.md) for engines being considered for future updates.
+
 ## Credits and license
 
 - The plumes are modified from Waterfall templates (many by Zorg) and Realism Overhaul's ROWaterfall. The files in the `Waterfall` folder are licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). See [its license file](GameData/FictionalRocketryExpansion/Waterfall/LICENSE.txt) for details.
