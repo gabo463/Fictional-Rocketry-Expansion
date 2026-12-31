@@ -40,7 +40,7 @@ These are optional.
 - [VAB Organizer](https://github.com/KSPModStewards/VABOrganizer)
 - [VAB Organizer RP-1 Configs](https://github.com/Cruesoe/VABOrganizer-RP-1-Configs) (recommended with RP-1, sorts the engines in the VAB)
 
-![A crewed lander touching down on a rocky moon with a red planet behind it](https://raw.githubusercontent.com/wiki/gabo463/Fictional-Rocketry-Expansion/images/lander.jpg)
+
 
 ## Realism Overhaul and RP-1
 
