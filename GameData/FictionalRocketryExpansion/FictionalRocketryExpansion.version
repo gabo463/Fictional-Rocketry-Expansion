@@ -2,7 +2,7 @@
 	"NAME": "Fictional Rocketry Expansion",
 	"URL": "https://raw.githubusercontent.com/gabo463/Fictional-Rocketry-Expansion/main/GameData/FictionalRocketryExpansion/FictionalRocketryExpansion.version",
 	"DOWNLOAD": "https://github.com/gabo463/Fictional-Rocketry-Expansion/releases",
-	"VERSION": { "MAJOR": 1, "MINOR": 0, "PATCH": 0, "BUILD": 0 },
+	"VERSION": { "MAJOR": 1, "MINOR": 1, "PATCH": 0, "BUILD": 0 },
 	"KSP_VERSION": { "MAJOR": 1, "MINOR": 13, "PATCH": 0 },
 	"KSP_VERSION_MIN": { "MAJOR": 1, "MINOR": 12, "PATCH": 0 },
 	"KSP_VERSION_MAX": { "MAJOR": 1, "MINOR": 13, "PATCH": 99 }

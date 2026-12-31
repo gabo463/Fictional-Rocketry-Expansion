@@ -2,7 +2,7 @@
 
 ![A nuclear-powered ship firing its engine above a cratered red world](https://raw.githubusercontent.com/wiki/gabo463/Fictional-Rocketry-Expansion/images/cover.jpg)
 
- Adds 30 speculative rocket engines: 14 chemical and 16 nuclear. Some extend real engine families, some are based on concepts that were studied but never flown, and the rest are invented.
+ Adds 18 speculative rocket engines: 2 chemical aerospikes and 16 nuclear. Some extend real engine families, some are based on concepts that were studied but never flown, and the rest are invented.
 
 It is built mainly for Realism Overhaul and RP-1, and also works in the stock game. The engines are real size with Realism Overhaul, and 64% scale with matching mass and thrust in the stock game.
 
